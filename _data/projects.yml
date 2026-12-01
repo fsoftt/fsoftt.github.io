@@ -177,7 +177,7 @@
   accent_2: "#14b8a6"
   description: >-
     Billete is an installable, offline personal budget that projects income, expenses, debts and savings month by
-    month for two years. Everything stays on your device: no account, no server, with JSON backup and Excel import.
+    month for as long as you choose. Everything stays on your device: no account, no server, with JSON backup and Excel import.
   tags: [JavaScript, PWA, Offline-first]
   highlights:
     - Month-by-month projection with alerts, debt payoff dates and what-if scenarios; landing in Spanish, English and Portuguese
