@@ -168,3 +168,17 @@
     - Before/after metrics (RAM, processes, services, privacy score 0-100)
     - Restore point, JSON backup and revert, with protected system apps
     - Landing page in Spanish, English and Portuguese
+
+- name: Billete
+  url: https://fsoftt.github.io/billete/
+  image: /assets/projects/billete.jpg
+  badge: Personal budget
+  accent: "#0f766e"
+  accent_2: "#14b8a6"
+  description: >-
+    Billete is an installable, offline personal budget that projects income, expenses, debts and savings month by
+    month for two years. Everything stays on your device: no account, no server, with JSON backup and Excel import.
+  tags: [JavaScript, PWA, Offline-first]
+  highlights:
+    - Month-by-month projection with alerts, debt payoff dates and what-if scenarios
+    - Imports an existing Excel budget in the browser, open it at fsoftt.github.io/billete/app/
