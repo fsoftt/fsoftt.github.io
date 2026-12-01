@@ -180,5 +180,5 @@
     month for two years. Everything stays on your device: no account, no server, with JSON backup and Excel import.
   tags: [JavaScript, PWA, Offline-first]
   highlights:
-    - Month-by-month projection with alerts, debt payoff dates and what-if scenarios
+    - Month-by-month projection with alerts, debt payoff dates and what-if scenarios; landing in Spanish, English and Portuguese
     - Imports an existing Excel budget in the browser, open it at fsoftt.github.io/billete/app/
