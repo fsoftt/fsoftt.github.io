@@ -182,3 +182,16 @@
   highlights:
     - Month-by-month projection with alerts, debt payoff dates and what-if scenarios; landing in Spanish, English and Portuguese
     - Imports an existing Excel budget in the browser, open it at fsoftt.github.io/billete/app/
+
+- name: Compas
+  url: https://fsoftt.github.io/compas/
+  badge: Drill editor
+  accent: "#f59e0b"
+  accent_2: "#7c3aed"
+  description: >-
+    Marching band drill editor. Offline PWA for phone, tablet or PC: street parades, fields or stages, animated
+    transitions between formations, music sync and per-performer coordinate sheets.
+  tags: [Svelte, TypeScript, PWA, Canvas]
+  highlights:
+    - Animated transitions between formations, synced to music
+    - Works offline on phone, tablet and PC; app at fsoftt.github.io/compas/app/
