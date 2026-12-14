@@ -191,8 +191,12 @@
   accent_2: "#7c5cff"
   description: >-
     Marching band drill editor. Offline PWA for phone, tablet or PC: street parades, fields or stages, animated
-    transitions between formations, music sync and per-performer coordinate sheets.
+    transitions between formations, music sync, collision checks, a 3D view, share links and per-performer coordinate sheets.
   tags: [Svelte, TypeScript, PWA, Canvas]
   highlights:
     - Animated transitions between formations, synced to music
+    - Collision detection: flags steps that are too long, crossings and performers outside the venue
+    - Shape templates (stars, letters, your own) with minimal-travel assignment
+    - 3D view from the stands, a drone or on foot; read-only share link with a QR code
+    - PDF coordinate sheets per performer and .compas files with the music included
     - Works offline on phone, tablet and PC; app at fsoftt.github.io/compas/app/
