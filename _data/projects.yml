@@ -200,3 +200,18 @@
     - 3D view from the stands, a drone or on foot; read-only share link with a QR code
     - PDF coordinate sheets per performer and .compas files with the music included
     - Works offline on phone, tablet and PC; app at fsoftt.github.io/compas/app/
+
+- name: Pilas
+  url: https://fsoftt.github.io/pilas/
+  image: /assets/projects/pilas.jpg
+  badge: Price comparison
+  accent: "#0e7c4a"
+  accent_2: "#c6f432"
+  description: >-
+    Pilas is an installable PWA that compares supermarket prices in Colombia. Scan a barcode while you shop and see
+    what the same product costs in other stores, from a crowdsourced database that anyone can add prices to.
+  tags: [Svelte, TypeScript, Supabase, PWA]
+  highlights:
+    - Barcode scanning in the browser, with price OCR from the camera
+    - Prices per store with unit price, freshness and how much more you pay than at the cheapest one
+    - Installable and offline-friendly; runs in demo mode without a backend
